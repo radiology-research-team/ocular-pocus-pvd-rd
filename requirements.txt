@@ -1,0 +1,18 @@
+# Core analysis (feature extraction + classification)
+numpy
+pandas
+opencv-python
+scipy
+scikit-learn
+matplotlib
+
+# Deep learning (segmentation, optional deep baseline)
+torch
+torchvision
+segmentation-models-pytorch
+albumentations
+
+# Interactive labeling app (notebook 01)
+gradio
+
+# SAM 2 is installed separately from source; see README.
